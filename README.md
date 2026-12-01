@@ -70,6 +70,8 @@
 
 <img width="400" align="top" src="https://raw.githubusercontent.com/jjuchan/jjuchan/main/github-metrics.svg">
 
+[![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=yjc7241&theme=dark)](https://solved.ac/yjc7241)
+
 
 </p>
 </div>
